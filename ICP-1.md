@@ -30,5 +30,5 @@ With our third task, we wanted to make a bar graph that would show the top fifte
 
 
 Video Link:
-
+[https://youtu.be/dakOE5B6hUk](https://youtu.be/dakOE5B6hUk)
 
